@@ -22,9 +22,8 @@ or unresolved after 48 hours.
 
 ## The Threat
 
-A bulk export of customer and supplier records is flagged outside business 
-hours. The activity traces back to a compromised internal account. Without 
-a structured response, the containment window closes fast — and the 
+A bulk export of customer and supplier data is detected outside business hours, traced to a compromised internal account.
+Without a structured response, the containment window closes fast and the 
 regulatory clock starts immediately.
 
 This playbook addresses three breach scenarios:
